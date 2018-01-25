@@ -1,6 +1,3 @@
-# Hexoshi
-# Copyright (C) 2014-2017 Julie Marchant <onpon4@riseup.net>
-#
 # This program is free software: you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
 # the Free Software Foundation, either version 3 of the License, or
@@ -30,7 +27,7 @@ setup(
     long_description=long_description,
     url='http://hexoshi.nongnu.org/',
     author='Julie Marchant',
-    # author_email='',
+    author_email='julie.chan@riseup.net',
 
     # Classifiers help users find your project by categorizing it.
     #
@@ -71,14 +68,14 @@ setup(
         'xsge_path>=1.0',
         'xsge_physics>=0.13',
         'tmx>=1.9',
-        # 'xsge_tmx>=1.1.2',
+        'xsge_tmx>=1.1.2',
     ],
 
     include_package_data=True,
 
     entry_points={
         'console_scripts': [
-            'hexoshi=hexoshi',
+            'hexoshi=hexoshi_game',
         ],
     },
 )
